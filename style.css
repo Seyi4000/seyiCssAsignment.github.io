@@ -1,0 +1,52 @@
+#resume{
+  max-width: 300px;
+  margin: auto;
+}
+.name{
+  font-weight: bold;
+  color: blue;
+  text-transform: uppercase;
+}
+.contact p {
+  font-style: italic;
+}
+
+.skills ul li{
+  border: 1px solid black;
+}
+
+#copyright{
+  font-size: 12px;
+  color: gray;
+}
+
+.categories li{
+  color:  darkgreen;
+}
+
+.categories ul li ul li{
+  font-style: italic;
+}
+
+.post > p{
+  background-color: lightgreen;
+}
+
+.post h2{
+  border-bottom: 1px solid black;
+}
+
+form small{
+  color: red;
+}
+
+form input{
+ background-color: lightgray;
+}
+
+#tab1:checked ~ .tab-content1{
+  display: block;
+}
+#tab2:checked ~ .tab-content2{
+  display: block;
+}
